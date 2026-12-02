@@ -1,0 +1,504 @@
+1
+00:00:00,000 --> 00:00:14,620
+ Okay, you can go if you want and you make another question or I can proceed, not a problem.
+
+2
+00:00:14,620 --> 00:00:16,900
+ Yeah, you go, okay.
+
+3
+00:00:16,900 --> 00:00:19,560
+ I'm mute, I'm mute, sorry.
+
+4
+00:00:19,560 --> 00:00:27,100
+ Sorry, you are not, you are mute.
+
+5
+00:00:27,100 --> 00:00:32,100
+ Okay.
+
+6
+00:00:32,100 --> 00:00:34,100
+ You can talk.
+
+7
+00:00:34,100 --> 00:00:38,100
+ Okay, thank you.
+
+8
+00:00:38,100 --> 00:00:41,100
+ I'm rough, I'm rough.
+
+9
+00:00:41,100 --> 00:00:44,100
+ You can copy it rough, I'm rough.
+
+10
+00:00:44,100 --> 00:00:46,100
+ Can you do it?
+
+11
+00:00:46,100 --> 00:00:49,100
+ You have the microphone.
+
+12
+00:00:49,100 --> 00:00:53,100
+ Okay.
+
+13
+00:00:53,100 --> 00:00:55,100
+ Can I go with the question?
+
+14
+00:00:55,100 --> 00:00:56,100
+ Yes.
+
+15
+00:00:56,100 --> 00:01:03,100
+ Okay, should roles such as developer tech lead come from a managed list or remain from text?
+
+16
+00:01:03,100 --> 00:01:09,100
+ So, when the resources are required, they give us the skills.
+
+17
+00:01:09,100 --> 00:01:17,100
+ So, based on that, we know they also have a little bit part that's called the note that we used to take.
+
+18
+00:01:17,100 --> 00:01:22,100
+ So, these emails that we get are usually not structured.
+
+19
+00:01:22,100 --> 00:01:25,100
+ Okay, so it is just taken from the conversation or something like that.
+
+20
+00:01:25,100 --> 00:01:33,100
+ But there is application for this that our colleagues in Italy are using to demand everything.
+
+21
+00:01:33,100 --> 00:01:54,100
+ And when the demand is set to near shore, so our countries, I receive the automatic email that is structured that says start date, end date, what are the skills, how many people, who is the PM and then it says notes and then they can put in the notes whatever they want, language or something.
+
+22
+00:01:54,100 --> 00:02:10,100
+ Okay, thank you.
+
+23
+00:02:10,100 --> 00:02:15,100
+ Are mandatory skills hard requirements or heavily weighted preference?
+
+24
+00:02:15,100 --> 00:02:24,100
+ If they say Java, it's mandatory.
+
+25
+00:02:24,100 --> 00:02:34,100
+ If they say we need Java Angular, we need someone who has good in Oracle and all the way, then it is impossible to find someone who fits everything.
+
+26
+00:02:34,100 --> 00:02:41,100
+ And usually if they require like three people and they say we want Java Angular, we can then offer, okay, I have this one with Java and this one with Angular, right?
+
+27
+00:02:41,100 --> 00:02:51,100
+ So we can work on that, but it depends on the skills, on the amount of and description that we get.
+
+28
+00:02:51,100 --> 00:02:55,100
+ So, yeah, that would be mainstream.
+
+29
+00:02:55,100 --> 00:03:06,100
+ It depends, but mostly at least 80% of the, like from 70 to 80% of the main skills we try to fill out.
+
+30
+00:03:06,100 --> 00:03:14,100
+ Okay.
+
+31
+00:03:14,100 --> 00:03:33,100
+ Okay, another good question we come up with as a team is about the multi person, so one second.
+
+32
+00:03:33,100 --> 00:03:37,100
+ So we have a question about the multi person request field.
+
+33
+00:03:37,100 --> 00:03:52,100
+ So let's say for a request of several people, does each confirm allocation count as one field position or because we have, let's say, three or more multiple person feeling the same request.
+
+34
+00:03:52,100 --> 00:03:59,100
+ Can we have partial allocations or just one candidate fields the position?
+
+35
+00:03:59,100 --> 00:04:10,100
+ Okay, so it depends what they ask for. So if they ask for three people, we had 100% allocation, we need to provide them three people and the demand is closed when all three positions are filled.
+
+36
+00:04:10,100 --> 00:04:11,100
+ Okay.
+
+37
+00:04:11,100 --> 00:04:12,100
+ Right.
+
+38
+00:04:12,100 --> 00:04:15,100
+ So, but we also need to track this position by position.
+
+39
+00:04:15,100 --> 00:04:28,100
+ So we need to say, okay, for example, if they requested five people and five Java developers and we have three on the bench and we give them three right away and we say we are going to hire two more, you will have to wait one month.
+
+40
+00:04:28,100 --> 00:04:31,100
+ And during that month, they do the good work.
+
+41
+00:04:31,100 --> 00:04:36,100
+ And they say, okay, we made a mistake, we actually need three people, these three people are doing the great job.
+
+42
+00:04:36,100 --> 00:04:43,100
+ So three position will be filled and two will be canceled and then the demand as a whole will be completed, right?
+
+43
+00:04:43,100 --> 00:04:49,100
+ So that is why we need to track these statuses position by position.
+
+44
+00:04:49,100 --> 00:04:51,100
+ Okay, position by position.
+
+45
+00:04:51,100 --> 00:04:57,100
+ So the final candidate decision is done by.
+
+46
+00:04:57,100 --> 00:04:58,100
+ By the PM.
+
+47
+00:04:58,100 --> 00:05:00,100
+ It is their team.
+
+48
+00:05:00,100 --> 00:05:01,100
+ Okay.
+
+49
+00:05:01,100 --> 00:05:02,100
+ Okay.
+
+50
+00:05:02,100 --> 00:05:05,100
+ The PM, all the PM.
+
+51
+00:05:05,100 --> 00:05:09,100
+ Even who requested, the person who requested, they, it is their final decision.
+
+52
+00:05:09,100 --> 00:05:10,100
+ Okay.
+
+53
+00:05:10,100 --> 00:05:11,100
+ Okay.
+
+54
+00:05:11,100 --> 00:05:13,100
+ What other?
+
+55
+00:05:13,100 --> 00:05:17,100
+ This seniority or range codes be judged.
+
+56
+00:05:17,100 --> 00:05:21,100
+ So how should seniority or range code be judged?
+
+57
+00:05:21,100 --> 00:05:33,100
+ So if the official seniority and workforce range codes can enable range candidate be proposed with exception note.
+
+58
+00:05:33,100 --> 00:05:40,100
+ Let's say we have a candidate that is above the qualifications or the requirements we.
+
+59
+00:05:40,100 --> 00:05:52,100
+ We can, we can say, so when we send the candidate, we usually write a sentence or two. So okay, I think this candidate is perfect fit or I will say this candidate is a little bit.
+
+60
+00:05:52,100 --> 00:05:59,100
+ More senior, a little bit more expensive, but maybe he, you can fill it one and two.
+
+61
+00:05:59,100 --> 00:06:00,100
+ So.
+
+62
+00:06:00,100 --> 00:06:02,100
+ Yes.
+
+63
+00:06:02,100 --> 00:06:04,100
+ That's how we do it.
+
+64
+00:06:04,100 --> 00:06:25,100
+ And the, and the, the part. So the seniority level. So let's say we evaluate everything from one to five. So how we specify among two, two specific employees that have.
+
+65
+00:06:25,100 --> 00:06:26,100
+ Okay.
+
+66
+00:06:26,100 --> 00:06:37,100
+ So let's say you evaluate people from one to five, but do they evaluate one to five? How is that when we receive the request from conversation, right?
+
+67
+00:06:37,100 --> 00:06:43,100
+ And from the email from the PM, they don't evaluate one to five.
+
+68
+00:06:43,100 --> 00:06:45,100
+ So why would we?
+
+69
+00:06:45,100 --> 00:06:47,100
+ Good, good, good idea.
+
+70
+00:06:47,100 --> 00:06:50,100
+ And pretty much.
+
+71
+00:06:50,100 --> 00:06:55,100
+ This is a lot of other question we can refer.
+
+72
+00:06:55,100 --> 00:06:57,100
+ I have, I have one question.
+
+73
+00:06:57,100 --> 00:07:07,100
+ So which functionalities are mandatory and which can be postponed without preventing the business from operating?
+
+74
+00:07:07,100 --> 00:07:19,100
+ So when I get a demand, what I want from this application right now I'm doing this in Excel. So what I need this application to do is to have somewhere to fill in all the data I have.
+
+75
+00:07:19,100 --> 00:07:28,100
+ Then I need to track all the series we sent internal and external. So internal people plus people we get from the market.
+
+76
+00:07:28,100 --> 00:07:39,100
+ I need to track their statuses. So when is the series sent? When is the feedback? What is the feedback? When is the interview? What's the feedback from the interview?
+
+77
+00:07:39,100 --> 00:07:50,100
+ Did they send an offer? Did they accept the offer? If they did accept, what is the start date? Things like that. Regarding the demand, we need to track what is the project? How many people?
+
+78
+00:07:50,100 --> 00:07:55,100
+ When did they initiate it? What is the start date? What is the end date?
+
+79
+00:07:55,100 --> 00:08:11,100
+ So initiation is very important because they can say on 1st of September, "Okay, I need 10 people for 15th of September." And then if we fail, we can say, "Okay, but you didn't give us 15 days." And if they give us 3 months in advance, then it's a different story.
+
+80
+00:08:11,100 --> 00:08:20,100
+ So these are the important things. We need to see what part of the organization, what is the name of the client, all these things we need to track.
+
+81
+00:08:20,100 --> 00:08:45,100
+ So the important thing for me here is to track all of that, to have the list that I can share, that I can take the report, let's say how many people we have in process, how many demands we are working on right now, how many of them are in application modernization, how many of them are in ETA, how many are in app modernize or IP or something like that.
+
+82
+00:08:45,100 --> 00:08:52,100
+ Okay, thank you. I have another question, but you responded with this.
+
+83
+00:08:52,100 --> 00:08:56,100
+ I don't know, guys, do you have?
+
+84
+00:08:56,100 --> 00:08:59,100
+ We are good, yeah, we are good.
+
+85
+00:08:59,100 --> 00:09:09,100
+ Okay, then I'm not going to waste your time. I'll leave you working or ask Sonela something, maybe it will be easier for you in Albania.
+
+86
+00:09:09,100 --> 00:09:16,100
+ Just a second, yes, do you have a question?
+
+87
+00:09:16,100 --> 00:09:22,100
+ I think it will echo.
+
+88
+00:09:22,100 --> 00:09:24,100
+ No, it's okay.
+
+89
+00:09:24,100 --> 00:09:35,100
+ Okay, so let's say at the moment a demand request is marked as failed. Does it automatically create an active project allocation in module 2?
+
+90
+00:09:35,100 --> 00:09:42,100
+ Well, there is a separate onboarding confirmation step.
+
+91
+00:09:42,100 --> 00:09:48,100
+ It should not be automatic because it's not always one-to-one. It's not always new project, right?
+
+92
+00:09:48,100 --> 00:09:56,100
+ Maybe it is the project from the, maybe it's a new project, so we need to create everything.
+
+93
+00:09:56,100 --> 00:10:03,100
+ Maybe it's the demand is to stop some older project that already have some expansion or some replacement for the people.
+
+94
+00:10:03,100 --> 00:10:08,100
+ Maybe some later company and the demand is for replacement, so it should not be automatic.
+
+95
+00:10:08,100 --> 00:10:14,100
+ But when it's filled, maybe to have a button that says, okay, do you want to go to allocation to fill this?
+
+96
+00:10:14,100 --> 00:10:18,100
+ It would be nice to have this option.
+
+97
+00:10:18,100 --> 00:10:24,100
+ Okay, one more question. Let's say the request itself is linked to what?
+
+98
+00:10:24,100 --> 00:10:34,100
+ To a project, to a unit, to a specific client, because this affects how we can, which can see this request.
+
+99
+00:10:34,100 --> 00:10:39,100
+ Okay, this application is used in near shore.
+
+100
+00:10:39,100 --> 00:10:44,100
+ So Italian people do not have access to this. So this is for us.
+
+101
+00:10:44,100 --> 00:10:46,100
+ Just for Albanians, okay.
+
+102
+00:10:46,100 --> 00:10:48,100
+ So for near shore, for Albanians.
+
+103
+00:10:48,100 --> 00:10:55,100
+ And who should see? Alexa, Veliko, Delia, they should see everything, right?
+
+104
+00:10:55,100 --> 00:10:59,100
+ HR business partners, should they see everything or just their part?
+
+105
+00:10:59,100 --> 00:11:06,100
+ I think they should see everything because sometimes they are helping each other on vacations.
+
+106
+00:11:06,100 --> 00:11:08,100
+ Full access for both, okay.
+
+107
+00:11:08,100 --> 00:11:11,100
+ Yes, for me as a PMO also access.
+
+108
+00:11:11,100 --> 00:11:14,100
+ Full access not for both, for all four of them, right?
+
+109
+00:11:14,100 --> 00:11:16,100
+ Yes, yes.
+
+110
+00:11:16,100 --> 00:11:21,100
+ But they should see, should they be able to edit this?
+
+111
+00:11:21,100 --> 00:11:29,100
+ No, I think I should only be able to edit, but they should be able to edit the tracking of the CVs we send, right?
+
+112
+00:11:29,100 --> 00:11:34,100
+ So the HRBPs should be able to track the sending.
+
+113
+00:11:34,100 --> 00:11:40,100
+ PMO should be able to edit the demand and tracking and the higher management should be able to see everything.
+
+114
+00:11:40,100 --> 00:11:45,100
+ They should not be able to edit because they are not working on the ground.
+
+115
+00:11:45,100 --> 00:11:47,100
+ They need just to see.
+
+116
+00:11:47,100 --> 00:11:52,100
+ Okay, okay.
+
+117
+00:11:52,100 --> 00:11:56,100
+ It's okay from our side, do you guys have any more questions?
+
+118
+00:11:56,100 --> 00:12:01,100
+ No, and I think we are also out of time, so...
+
+119
+00:12:01,100 --> 00:12:03,100
+ It's already been 15 minutes.
+
+120
+00:12:03,100 --> 00:12:04,100
+ Okay, okay.
+
+121
+00:12:04,100 --> 00:12:06,100
+ See you guys after lunch.
+
+122
+00:12:06,100 --> 00:12:08,100
+ Thank you.
+
+123
+00:12:15,100 --> 00:12:17,100
+ Adopt.
+
+124
+00:12:17,100 --> 00:12:19,100
+ Adopt.
+
+125
+00:12:19,100 --> 00:12:21,100
+ Adopt, that's it.
+
+126
+00:12:21,100 --> 00:12:23,100
+ Adopt.
+
