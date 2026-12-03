@@ -11,4 +11,5 @@ The modules share a Spring Boot backend, React frontend, and PostgreSQL database
 
 **Start here:** [docs/tasks/module-02/README.md](docs/tasks/module-02/README.md)
 
-That folder contains the 2-week epic plan, day-by-day tasks, data model, API scope, and demo script. The reference business specification is in [optimal-spec.md](optimal-spec.md). The epic checklists are planning artifacts, not a live implementation status report.
+That folder contains the 2-week epic plan, day-by-day tasks, data model, API scope, and demo script. The reference business specification is in [optimal-spec.md](optimal-spec.md). The epic checklists are planning artifacts, not a live implementation status report..
+
